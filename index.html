@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kazmo | مساعدك الذكي على ويندوز</title>
+<meta name="description" content="Kazmo مساعد ذكي لويندوز: يقرأ ملفاتك، يبني لك مشاريع كاملة، ويكلمك بالصوت.">
+<meta property="og:title" content="Kazmo | مساعدك الذكي على ويندوز"><meta property="og:description" content="يقرأ ملفاتك، يبني لك مشاريع كاملة، ويكلمك بالصوت."><meta property="og:image" content="https://alsakkaf-dev.github.io/kazmo/assets/og.jpg">
+<meta name="theme-color" content="#101114">
+<link rel="icon" href="assets/icon-48.png?v=18"><link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/alexandria-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/home.css?v=18">
+</head>
+<body>
+<canvas id="intro" aria-hidden="true"></canvas>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header class="top" id="top">
+  <a class="logo" href="#hero" dir="ltr" aria-label="Kazmo"><img id="mark" src="assets/name.svg?v=18" alt="Kazmo" width="113" height="23"></a>
+  <nav>
+    <a href="#work" data-ar="كيف يشتغل" data-en="How it works">كيف يشتغل</a>
+    <a href="#more" data-ar="المزايا" data-en="Features">المزايا</a>
+    <a href="#privacy" data-ar="خصوصيتك" data-en="Privacy">خصوصيتك</a>
+  </nav>
+  <button class="lang" id="lang" type="button">English</button>
+  <a class="btn small" href="https://github.com/Alsakkaf-dev/kazmo/releases/latest/download/KazmoSetup.exe" data-ar="نزّل البرنامج" data-en="Download">نزّل البرنامج</a>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <div class="lead">
+    <i id="perch" aria-hidden="true"></i>
+    <h1><span class="ln"><span data-ar="مساعدك الذكي" data-en="Your smart assistant">مساعدك الذكي</span></span><span class="ln"><span data-ar="على ويندوز" data-en="for Windows">على ويندوز</span></span></h1>
+    <div class="pitch">
+      <p data-ar="اسأله، أعطه ملفاتك، أو سلّمه مشروع كامل. Kazmo يشتغل معك من نافذة وحدة على جهازك." data-en="Ask it, give it your files, or hand it a whole project. Kazmo works with you from one window on your PC.">اسأله، أعطه ملفاتك، أو سلّمه مشروع كامل. Kazmo يشتغل معك من نافذة وحدة على جهازك.</p>
+      <a class="btn" href="https://github.com/Alsakkaf-dev/kazmo/releases/latest/download/KazmoSetup.exe"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M0 0h9.4v9.4H0zM10.6 0H20v9.4h-9.4zM0 10.6h9.4V20H0zM10.6 10.6H20V20h-9.4z"/></svg><span data-ar="نزّل لويندوز" data-en="Download for Windows">نزّل لويندوز</span></a>
+      <small data-ar="مجاني، لويندوز 10 و11" data-en="Free, for Windows 10 and 11">مجاني، لويندوز 10 و11</small>
+    </div>
+  </div>
+  <div class="scene" id="scene">
+    <canvas id="blocks" aria-hidden="true"></canvas>
+    <div class="win wide"><img data-img="home" width="2560" height="1600" data-alt-ar="نافذة Kazmo الرئيسية" data-alt-en="The Kazmo home window" alt="نافذة Kazmo الرئيسية"></div>
+    <img class="o3 a" data-d=".16" src="assets/3d/image.webp?v=18" alt="" width="760" height="700">
+    <img class="o3 b" data-d="-.1" src="assets/3d/chart.webp?v=18" alt="" width="600" height="760">
+    <div class="win tall"><img data-img="start" width="1720" height="1560" alt=""></div>
+  </div>
+</section>
+
+<div id="work">
+  <section class="chap c1"><div class="pin">
+    <div class="txt">
+      <h2 data-ar="أعطه الملف، واسأله." data-en="Give it the file. Ask.">أعطه الملف، واسأله.</h2>
+      <p data-ar="يقرأ PDF وWord وExcel والصور، ويعطيك المهم بدل ما تدور عليه صفحة صفحة." data-en="It reads PDF, Word, Excel and pictures, and gives you what matters so you don't hunt page by page.">يقرأ PDF وWord وExcel والصور، ويعطيك المهم بدل ما تدور عليه صفحة صفحة.</p>
+    </div>
+    <div class="box"><div class="win"><img data-img="file1" width="1720" height="1560" alt=""><img data-img="file2" width="1720" height="1560" alt=""><img data-img="file3" width="1720" height="1560" data-alt-ar="Kazmo يلخص عقد إيجار ويطلع بنوده المهمة" data-alt-en="Kazmo summarizing a lease and its key terms" alt=""></div><img class="obj" data-d="-.12" src="assets/3d/docs.webp?v=18" alt=""></div>
+  </div></section>
+
+  <section class="chap c2"><div class="pin">
+    <div class="txt">
+      <h2 data-ar="قل له وش تبي، وهو يبنيه." data-en="Say what you want. It builds it.">قل له وش تبي، وهو يبنيه.</h2>
+      <p data-ar="يشتغل داخل المجلد اللي تختاره: يخطط، يكتب الملفات، يجرّب، ويصلّح الأخطاء لين يخلص." data-en="It works inside the folder you choose: it plans, writes the files, tests, and fixes problems until it is done.">يشتغل داخل المجلد اللي تختاره: يخطط، يكتب الملفات، يجرّب، ويصلّح الأخطاء لين يخلص.</p>
+    </div>
+    <div class="box"><div class="win"><img data-img="build1" width="1720" height="1560" alt=""><img data-img="build2" width="1720" height="1560" alt=""><img data-img="build3" width="1720" height="1560" data-alt-ar="Kazmo يخلص موقع متجر قهوة ويختبره" data-alt-en="Kazmo finishing and testing a coffee shop website" alt=""></div><img class="obj" data-d="-.12" src="assets/3d/project.webp?v=18" alt=""></div>
+  </div></section>
+
+  <section class="chap c3"><div class="pin">
+    <div class="txt">
+      <h2 data-ar="أو كلّمه بصوتك." data-en="Or just talk to it.">أو كلّمه بصوتك.</h2>
+      <p data-ar="مكالمة عادية بالعربي أو الإنجليزي. قاطعه متى ما بغيت، وهو يكمل معك." data-en="A normal call, in Arabic or English. Interrupt whenever you like and it follows along.">مكالمة عادية بالعربي أو الإنجليزي. قاطعه متى ما بغيت، وهو يكمل معك.</p>
+    </div>
+    <div class="box"><div class="win"><img data-img="call1" width="1720" height="1560" alt=""><img data-img="call2" width="1720" height="1560" data-alt-ar="مكالمة صوتية مع Kazmo" data-alt-en="A voice call with Kazmo" alt=""></div><img class="obj" data-d="-.12" src="assets/3d/voice.webp?v=18" alt=""></div>
+  </div></section>
+</div>
+
+<section class="more" id="more">
+  <h2 data-ar="وهذا بعد يعرف له" data-en="It can also do this">وهذا بعد يعرف له</h2>
+  <ul class="bento">
+    <li class="wide sky"><div><b data-ar="يصنع الصور" data-en="Make images">يصنع الصور</b><span data-ar="صور واقعية ورسومات من وصفك" data-en="Realistic photos and art from your words">صور واقعية ورسومات من وصفك</span></div><img src="assets/3d/image.webp?v=18" alt="" loading="lazy"></li>
+    <li class="peach"><div><b data-ar="يكتب ملفات Office" data-en="Write Office files">يكتب ملفات Office</b><span data-ar="Excel وWord وPDF تفتحها عادي" data-en="Excel, Word and PDF files you can open">Excel وWord وPDF تفتحها عادي</span></div><img src="assets/3d/docs.webp?v=18" alt="" loading="lazy"></li>
+    <li class="stone"><div><b data-ar="يبحث في الإنترنت" data-en="Search the web">يبحث في الإنترنت</b><span data-ar="أجوبة جديدة ومعها مصادرها" data-en="Fresh answers with their sources">أجوبة جديدة ومعها مصادرها</span></div><img src="assets/3d/web.webp?v=18" alt="" loading="lazy"></li>
+    <li class="stone"><div><b data-ar="يحسب ويرسم" data-en="Calculate and chart">يحسب ويرسم</b><span data-ar="يحلل أرقامك ويطلع لك رسم بياني" data-en="Works through your numbers and draws the chart">يحلل أرقامك ويطلع لك رسم بياني</span></div><img src="assets/3d/chart.webp?v=18" alt="" loading="lazy"></li>
+    <li class="peach"><div><b data-ar="يعدّل صورك" data-en="Edit your photos">يعدّل صورك</b><span data-ar="يغيّر أو يشيل أو يدمج" data-en="Change, remove or combine">يغيّر أو يشيل أو يدمج</span></div><img src="assets/3d/edit.webp?v=18" alt="" loading="lazy"></li>
+    <li class="wide ink"><div><b data-ar="يذكّرك" data-en="Remind you">يذكّرك</b><span data-ar="قل له الموعد، وينبهك على جهازك" data-en="Tell it when, and it alerts you on your PC">قل له الموعد، وينبهك على جهازك</span></div><img src="assets/3d/clock.webp?v=18" alt="" loading="lazy"></li>
+  </ul>
+</section>
+
+<section class="priv" id="privacy">
+  <h2 data-ar="وش يبقى عندك، ووش يطلع" data-en="What stays, and what leaves">وش يبقى عندك، ووش يطلع</h2>
+  <div class="two">
+    <div><h3 data-ar="يبقى على جهازك" data-en="Stays on your PC">يبقى على جهازك</h3><p data-ar="محادثاتك ومشاريعك وإعداداتك محفوظة على جهازك، مو على خادم عندنا." data-en="Your chats, projects and settings are saved on your PC, not on a server of ours.">محادثاتك ومشاريعك وإعداداتك محفوظة على جهازك، مو على خادم عندنا.</p></div>
+    <div><h3 data-ar="يطلع عشان يجيك الرد" data-en="Leaves to get your answer">يطلع عشان يجيك الرد</h3><p data-ar="رسالتك، ومعها اللي يحتاجه الرد من ملف أو صورة أو صوت، تروح لمزوّد الخدمة." data-en="Your message, and whatever the answer needs from a file, picture or audio, goes to the service provider.">رسالتك، ومعها اللي يحتاجه الرد من ملف أو صورة أو صوت، تروح لمزوّد الخدمة.</p></div>
+  </div>
+  <a class="lnk" href="privacy.html" data-ar="اقرأ سياسة الخصوصية" data-en="Read the privacy policy">اقرأ سياسة الخصوصية</a>
+</section>
+
+<section class="end" id="end">
+  <div class="endtxt">
+    <h2 data-ar="جاهز يشتغل معك." data-en="Ready to work with you.">جاهز يشتغل معك.</h2>
+    <a class="btn hot" href="https://github.com/Alsakkaf-dev/kazmo/releases/latest/download/KazmoSetup.exe"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M0 0h9.4v9.4H0zM10.6 0H20v9.4h-9.4zM0 10.6h9.4V20H0zM10.6 10.6H20V20h-9.4z"/></svg><span data-ar="نزّل لويندوز" data-en="Download for Windows">نزّل لويندوز</span></a>
+    <small data-ar="مجاني، لويندوز 10 و11، نسخة 64 بت" data-en="Free, for Windows 10 and 11 (64-bit)">مجاني، لويندوز 10 و11، نسخة 64 بت</small>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span dir="ltr">© 2026 Alsakkaf</span>
+  <a href="privacy.html" data-ar="الخصوصية" data-en="Privacy">الخصوصية</a>
+  <a href="terms.html" data-ar="الشروط" data-en="Terms">الشروط</a>
+</footer>
+<script src="assets/home.js?v=18"></script>
+</body>
+</html>
