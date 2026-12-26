@@ -1,0 +1,707 @@
+# Kazmo (كازمو)
+
+> Kazmo AI for Windows is a free smart assistant that summarizes PDF, Word and Excel files, builds whole projects in your folder, and talks with you by voice.
+
+Made by Alsakkaf. Runs on Windows 10 and 11, 64-bit. Free to download and use; daily limits depend on the plan. An account and an internet connection are needed.
+
+Source: https://kazmo.alsakkaf.site/en/scanned-pdf-checker.html
+
+# Is my PDF scanned?
+
+Choose a PDF and this free checker tells you which pages have real text and which are only pictures of text. It also counts the words and estimates the reading time. The file is opened inside your browser and is never uploaded, so you can check a private document too.
+Choose a PDF
+or drop it here
+
+## What the result means
+
+- Result: What you can do
+- Not scanned: Search it, copy from it, or summarize it right away.
+- Some pages are scanned: Those pages are skipped by search. Often it is a signed page or an attachment.
+- Scanned: It needs text recognition (OCR) first. See how to read a scanned PDF .
+- No text: The letters were turned into shapes, which some design programs do. Treat it like a scan.
+
+## Check without any tool
+
+Open the PDF and press Ctrl + F. Search for a word you can see on the page. If it is not found, that page is probably a picture.
+
+## Common questions
+
+### Is my file uploaded?
+
+No. The page opens the file inside your browser, and nothing about it is sent to us or anyone else.
+
+### Is there a size limit?
+
+No fixed limit. A very large file depends on the memory of your device.
+
+### Why does it say a page is scanned when I can read it?
+
+You can read it because it is a photo of text. The file has no letters in it, so a computer can't search or copy them.
+
+### What if the scan was already made searchable?
+
+Then it has a hidden text layer, and this checker counts it as text, because you can search and copy it.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/what-is-kazmo.html
+
+# What is Kazmo?
+
+Kazmo (كازمو) is a free smart assistant for Windows 10 and 11, made by Alsakkaf. You install it, and it lives in one window on your PC. It answers questions, reads your PDF, Word and Excel files, builds whole projects in a folder you choose, and talks with you in Arabic and English.
+
+## What it does
+
+- Summarizes PDF files, including long ones and scanned pages.
+
+- Answers questions about Word and Excel files, and writes new ones you can open and edit.
+
+- Builds a project inside a folder you choose: it plans, writes the files, tests them and fixes what breaks.
+
+- Talks with you by voice in Arabic and English.
+
+- Searches the web and shows its sources, makes and edits images, draws charts from your numbers, and reminds you on time.
+
+## What you need
+
+- Windows 10 or Windows 11, 64-bit.
+
+- An internet connection.
+
+- A microphone, only if you want to talk to it.
+
+## How to install it
+
+- Download KazmoSetup.exe. It comes from Kazmo's own releases page on GitHub.
+
+- Open the file and follow the steps. It installs for your Windows user only.
+
+- Open Kazmo and sign in with Google, GitHub, Discord or your email.
+
+Kazmo is a new program, so Windows may show a "Windows protected your PC" message. Check that the file came from this site or from the Kazmo releases page before you continue.
+
+## Where do my files go?
+
+Your chats, files and projects are saved on your PC, and a copy is kept with your account so you find them on your other devices. You can turn that copy off in Settings, Privacy. To answer you, your message and what the answer needs from your files are sent to the service that writes the answer. The privacy policy lists all of it.
+
+## Can it be wrong?
+
+Yes. Like any assistant of its kind it can make mistakes, so check anything important before you rely on it.
+
+## Common questions
+
+### Is Kazmo free?
+
+Yes. It is free to download and use. How much you can use in a day depends on your plan.
+
+### Does Kazmo work on a Mac or a phone?
+
+No. Kazmo is for Windows 10 and Windows 11, 64-bit.
+
+### Do I need an account?
+
+Yes. You can sign in with Google, GitHub, Discord or your email.
+
+### Does it work in Arabic?
+
+Yes. You can write and speak in Arabic or English.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/summarize-pdf-on-windows.html
+
+# How to summarize a PDF on Windows
+
+To summarize a PDF on Windows, add the file to Kazmo, say what you need from it, and keep asking. You don't have to copy the text or split the file first. Long and scanned PDFs work too. For a contract, a grade or a payment, ask for the page number and read that page yourself.
+
+## Step by step
+
+- Download Kazmo and open it.
+
+- Press + in the message box and choose your PDF.
+
+- Write what you want, for example "Summarize this lease. What should I watch out for?"
+
+- Ask about anything that is not clear. Kazmo still has the file, so you can go straight to the next question.
+
+## Ask for the summary you really need
+
+"Summarize this" gives you a general answer. Say who it is for and what you will do with it, and the result is much more useful:
+
+- A contract: "List the dates, the payments and every way I can lose money."
+
+- A lecture: "What are the five ideas most likely to be in the exam, and on which pages?"
+
+- A report: "What changed since last year? Give me the numbers in a table."
+
+- A manual: "How do I reset it? Only the steps."
+
+- A paper: "What did they test, what did they find, and what do they admit they don't know?"
+
+## Long PDFs
+
+For a long file, ask by chapter or by page range: "Summarize pages 40 to 65." Then ask for one short summary of everything. You get more detail than from a single request for the whole book.
+
+## When the PDF is a scan
+
+If you can't select the words in the file, its pages are pictures. Kazmo reads those too. See how to read a scanned PDF.
+
+## Check what matters
+
+A summary leaves things out, and it can be wrong. For a contract, a grade or a payment, ask for the page number and read that page yourself.
+
+## Common questions
+
+### Is it free?
+
+Yes, Kazmo is free to download and use. How much you can use in a day depends on your plan.
+
+### Does my PDF leave my computer?
+
+The parts the answer needs are sent to the service that writes the answer. The privacy policy explains what is sent and kept.
+
+### Can I ask about more than one PDF?
+
+Yes. Add them together and say how you want them compared.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/read-scanned-pdf.html
+
+# How to read a scanned PDF
+
+A scanned PDF is a set of photos of paper, so you can't select or search the words in it. To read one on Windows, add it to Kazmo and ask your question. It notices the scanned pages by itself and reads the words from the picture, in Arabic and English. Check numbers and names against the page.
+
+## How to tell if a PDF is scanned
+
+Open it and try to select one line with the mouse. If the whole page is selected, or nothing is, the page is a picture. Or let our free scanned PDF checker tell you, page by page. Some files mix both: normal pages with a few scanned ones, such as a signed last page.
+
+## Read it with Kazmo
+
+- Get Kazmo and open it.
+
+- Press + and add the PDF, the same as any other file.
+
+- Ask your question. Kazmo notices the scanned pages by itself and reads the words from the picture with the text recognition (OCR) that is part of Windows.
+
+In a long scan, tell it which pages you care about: "Read pages 12 to 18 and list the amounts."
+
+## Get a better result
+
+- Straight and sharp wins. If you are scanning the paper yourself, 300 dpi and a flat page make the biggest difference.
+
+- Handwriting is hard. Printed text reads well. Treat handwritten notes as a guess.
+
+- Check the numbers. A 1 and a 7, or a 5 and a 6, are easy to mix up in a weak scan. Compare amounts and dates with the page.
+
+- Arabic and English are the two languages it reads from scans. If one of them comes out wrong, add that language in Windows, under Settings, Time & language.
+
+## Photos of paper
+
+A picture from your phone works in the same way. Add the photo and ask what it says.
+
+Next: how to ask for a summary that is worth reading.
+
+## Common questions
+
+### Which languages can it read from a scan?
+
+Arabic and English.
+
+### How do I know which pages are scanned?
+
+Use our free checker. It lists the scanned pages, and your file is not uploaded.
+
+### Why are some words wrong?
+
+The scan is weak, crooked or handwritten. A sharper scan at 300 dpi helps more than anything else.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/ask-questions-about-excel-and-word-files.html
+
+# Ask questions about your Excel and Word files
+
+Add an Excel or Word file to Kazmo and ask about it in the words you would use with a colleague. You don't need a formula to find out which month cost the most. It can also give you a chart, or a new Excel, Word or PDF file that opens normally. Keep your original file.
+
+## Questions to ask an Excel file
+
+- "Which three customers bought less this year than last year?"
+
+- "Add up the transport costs by month and draw a chart."
+
+- "Are there rows that appear twice?"
+
+- "Explain what the formula in column F does."
+
+## Questions to ask a Word file
+
+- "What do they want from me, and by when?"
+
+- "Rewrite the second section so that it is half as long."
+
+- "Does this report contradict itself anywhere?"
+
+## Get a file back, not only an answer
+
+Kazmo also writes Excel, Word and PDF files. Ask for "a home budget sheet for this month, my budget is 6,000" and you get a sheet that opens in Excel. Change a number and the total updates by itself.
+
+## Step by step
+
+- Download Kazmo for Windows and open it.
+
+- Press + and choose the file.
+
+- Ask your question, or say which file you want made.
+
+## Good to know
+
+- In a very large sheet, name the sheet and the columns you mean. The answer is faster and more exact.
+
+- Keep your original. Ask for changes in a new file, then compare the two.
+
+- Check a total or two by hand before you send the numbers to anyone.
+
+Your file is a PDF? See how to summarize a PDF on Windows.
+
+## Common questions
+
+### Do I need Microsoft Office?
+
+Not to ask questions about a file. To open the Excel and Word files it makes, you need a program that opens them.
+
+### Can it change my file?
+
+Ask for the changes in a new file, so your original stays as it was.
+
+### Can I trust the totals?
+
+Check one or two by hand before you send them to anyone. It can make mistakes.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/build-a-project-in-a-folder.html
+
+# Build a whole project in a folder on your PC
+
+Kazmo builds a project in a real folder on your PC. You choose the folder and describe the result, for example a website for a shop. It plans the work, writes the files, tests them and fixes what fails. A chat website gives you code to copy. Here the files are already in place.
+
+## Step by step
+
+- Download Kazmo and open it.
+
+- Choose a folder. For a first try, make a new empty one.
+
+- Describe the result: "Make a website for a sweets shop with a home page, a menu and our opening hours."
+
+- Follow the steps while it works, and open the result when it is done.
+
+- Ask for changes in plain words: "Make the menu two columns on a computer and one on a phone."
+
+## How to describe a project well
+
+- Say who will use it. "For customers on their phones" changes many small decisions.
+
+- Say what must be in it, and what must not.
+
+- Give it your material. Put your photos, prices and texts in the folder first.
+
+- Start small. Get one page right, then ask for the next.
+
+## Good first projects
+
+- A website for a shop, an event or yourself.
+
+- A small tool that renames or sorts files.
+
+- A page that calculates something you calculate every week.
+
+## Keep your work safe
+
+If the folder already has something important in it, make a copy first. Read through anything that will handle other people's data or money before you use it for real.
+
+## Common questions
+
+### Do I need to know programming?
+
+No, for a simple website or tool. For anything that handles money or other people's data, have someone who knows check it.
+
+### Which folder can it work in?
+
+The one you choose. Start with a new empty folder.
+
+### Can I change the result myself?
+
+Yes. They are normal files. Open them in any editor, or ask Kazmo for the change.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/voice-assistant-arabic-english.html
+
+# A voice assistant for Windows, in Arabic and English
+
+Kazmo is a voice assistant for Windows 10 and 11 that speaks Arabic and English. You press the call button and talk, it answers aloud, and you can interrupt it in the middle of a sentence. When the call ends, the chat is still there to read. You need a microphone and an internet connection.
+
+## Start a call
+
+- Download Kazmo for Windows and open it.
+
+- Press the call button beside the message box.
+
+- Let Windows use your microphone, then speak normally in Arabic or English.
+
+If you only want to dictate a message, use the microphone button instead. Your words are written in the box, and you send them when you are ready.
+
+## Ways to use it
+
+- Practising a language. "Speak English with me and correct me at the end."
+
+- Preparing for an interview. "Ask me one question at a time for a sales job."
+
+- Thinking aloud. Explain a problem and ask what you missed.
+
+- Busy hands. Ask while you cook, draw or fix something.
+
+## If it doesn't hear you well
+
+- Check that the right microphone is chosen in Windows, under Settings, System, Sound.
+
+- Use headphones in a noisy room, so the microphone doesn't pick up the speakers.
+
+- Check that Windows lets desktop apps use the microphone, under Settings, Privacy & security, Microphone.
+
+## Your voice and your privacy
+
+To answer you, your voice goes to the service that turns it into words. The privacy policy says which services Kazmo uses and what is kept.
+
+## Common questions
+
+### Can I switch language during a call?
+
+It understands Arabic and English. If it stays in the wrong one, ask it to change.
+
+### Does it listen all the time?
+
+No. A call starts when you press the button, and it ends when you end it.
+
+### Can I dictate instead of calling?
+
+Yes. The microphone button writes what you say in the message box, and you send it when you are ready.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/summarize-a-contract.html
+
+# Summarize a contract before you sign it
+
+To summarize a contract, add the file to Kazmo and ask for four things: the dates, the payments, how it ends, and what happens if someone breaks it. You get a short table to check against the page. It helps you find the clauses that matter, but it does not replace a lawyer.
+
+- Ask this: Why it matters
+- List every date and deadline, with the page number.: Notice periods are easy to miss, and missing one can renew the contract.
+- What do I pay, when, and what can make it go up?: Fees and yearly increases often sit far from the price.
+- How can each side end it, and what does that cost?: The exit is what you will need on a bad day.
+- Which clauses are unusual for this kind of contract?: It gives you a list of things to question, not a verdict.
+- What is missing that I should ask about?: Silence on repairs, refunds or ownership causes arguments later.
+
+## Read these parts yourself
+
+- Automatic renewal and the notice period.
+- Penalties, deposits and anything "non-refundable".
+- Who owns the work, the data or the improvements.
+- Which country's law applies, and where a dispute is settled.
+
+## Compare two versions
+
+If you were sent a new version, add both files and ask "What changed between these two, clause by clause?" Ask for the old and the new wording side by side, then check each change in the file.
+
+## How to start
+
+- Download Kazmo for Windows and open it.
+- Press + in the message box and add the file.
+- Ask one of the questions above, in your own words.
+
+## Common questions
+
+### Can I rely on the summary to sign?
+
+No. Use it to find what to read and what to ask. For a contract with real money or risk in it, talk to a lawyer.
+
+### Does it work with a scanned contract?
+
+Yes. Kazmo reads scanned pages in Arabic and English, but check names, dates and amounts against the page.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/turn-lecture-slides-into-study-notes.html
+
+# Turn lecture slides into study notes
+
+Add the lecture file to Kazmo and ask for notes in your own order: the main ideas first, then the details, then questions to test yourself. Slides leave out what the teacher said aloud, so ask it to mark every point that the slides mention but do not explain.
+
+- When: Ask for
+- Before the lecture: Ten lines on what this is about, and the words I should know.
+- The same evening: Notes with a heading for each idea and the slide number beside it.
+- A week later: Ten questions without the answers. I will answer, then you correct me.
+- Before the exam: What connects these four lectures? Where do they disagree?
+
+## Test yourself, don't only read
+
+Reading a clean summary feels like learning, but answering a question from memory shows you what you really know. Ask Kazmo to put one question at a time, wait for your answer, and explain only what you got wrong.
+
+## Keep the course in one place
+
+Put the lectures of one course in one project. Then you can ask a question about the whole course and not only about one file.
+
+## How to start
+
+- Download Kazmo for Windows and open it.
+- Press + in the message box and add the file.
+- Ask one of the questions above, in your own words.
+
+## Common questions
+
+### Can it make flashcards?
+
+Yes. Ask for flashcards from the file and say how many you want.
+
+### Will it give me the exam questions?
+
+No. It can only guess from the material. Look at old exams and at what your teacher repeats.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/understand-a-research-paper.html
+
+# How to understand a research paper faster
+
+Don't read a paper from the first line to the last. Ask what question it answers, how the authors tested it, what they found and what they admit is weak. With the PDF open in Kazmo you can ask these in order, then read the method and the main figure yourself.
+
+- Question: Where the answer usually is
+- What was not known before this paper?: The end of the introduction
+- Who or what was tested, and how many?: The method section
+- What is the main number, and how certain is it?: The results and the main table
+- What else could explain the result?: The discussion
+- What do the authors say is weak?: Limitations, near the end
+- Who paid for it?: The notes before the references
+
+## Ask for the level you need
+
+"Explain the method as if I know statistics but not biology" works better than "explain it simply". Say what you already know, and Kazmo can skip it.
+
+## Never cite a paper from a summary
+
+Open the page and check that the sentence is there before you quote it. If you ask for other papers on the topic, open each one and make sure it exists and says what you were told.
+
+## How to start
+
+- Download Kazmo for Windows and open it.
+- Press + in the message box and add the file.
+- Ask one of the questions above, in your own words.
+
+## Common questions
+
+### Can it compare several papers?
+
+Yes. Add them together and ask for a table with the question, the method, the sample and the result of each one.
+
+### Can it read the figures?
+
+It can look at a picture of a figure, but read the values from the paper's own table when there is one.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/invoices-to-excel.html
+
+# Turn invoices and receipts into an Excel sheet
+
+Add your invoices to Kazmo and ask for one Excel sheet with a row for each invoice and the columns you name. Digital PDFs give the best result, and photos of receipts work too if they are sharp. Ask for a total, then compare it with your bank statement.
+
+- Column: Tell Kazmo
+- Date: Use day, month, year, and leave it empty if you are not sure.
+- Seller: Use the same spelling for the same seller.
+- Tax: Take it from the invoice. Don't calculate it.
+- Total: As a number, with the currency in its own column.
+- File name: So I can find the original again.
+
+## Check it in a minute
+
+- Count the rows. There should be one for each invoice.
+- Sort by total and look at the largest and the smallest.
+- Ask for a list of the rows it was not sure about.
+
+## Work in small groups
+
+Start with five invoices. When the sheet looks right, ask for the rest in the same form. A mistake in the columns is easier to fix at five rows than at two hundred.
+
+## How to start
+
+- Download Kazmo for Windows and open it.
+- Press + in the message box and add the file.
+- Ask one of the questions above, in your own words.
+
+## Common questions
+
+### Can it read a crumpled receipt?
+
+Sometimes. Flatten it, use good light, and check the numbers. Faded thermal paper is often unreadable for anyone.
+
+### Is the sheet a normal Excel file?
+
+Yes. You can open it in Excel, change it and share it.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/compare-two-documents.html
+
+# Compare two versions of a document
+
+Add both files to Kazmo, say which one is newer, and ask what changed in meaning. For an exact word-by-word comparison of two Word files, use Compare in Word's Review tab. The two answer different questions, so for an important document it is worth doing both.
+
+- You want: Use
+- Every changed letter in two Word files: Word: Review, Compare
+- What the changes mean for me: Kazmo: "What changed, and who gains from each change?"
+- A PDF against a Word file: Kazmo: add both and ask for a table
+- Two offers that are written differently: Kazmo: "Put both offers in one table with the same rows"
+
+## A question that finds the quiet changes
+
+Ask: "Which sentences are in the old version and gone from the new one?" People notice what was added. What was taken out is easier to miss.
+
+## Check the result
+
+Pick two changes from the list and find them in both files. If one is not there, ask again with a smaller part, such as one chapter at a time.
+
+## How to start
+
+- Download Kazmo for Windows and open it.
+- Press + in the message box and add the file.
+- Ask one of the questions above, in your own words.
+
+## Common questions
+
+### Does it find every change?
+
+Not always. It is good at meaning, not at counting. Use Word's Compare when each letter matters.
+
+### Can I compare more than two files?
+
+Yes, but ask for one table with the same rows for each file, so nothing is skipped.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/translate-a-document-arabic-english.html
+
+# Translate a document between Arabic and English
+
+Add the file to Kazmo, say who will read the translation, and ask for a Word file. Naming the reader changes the result more than anything else, because a letter to a ministry and a message to a customer need different Arabic. Then check the names, the numbers and the dates.
+
+- Check: What goes wrong
+- Names of people and places: One name can be spelled several ways in English. Give the spelling from the passport.
+- Numbers and dates: 03/04 is 3 April in one country and 4 March in another.
+- Direction: Arabic runs right to left, so tables and lists should start from the right.
+- Special terms: Give a short list of the words you always use, and ask for the same ones each time.
+
+## Ask for a natural result
+
+Say "Write it the way an Arabic speaker would write it, not word by word." Then ask for the three sentences it found hardest, and read those first.
+
+## Official papers
+
+Courts, embassies and universities often ask for a certified translator. A translation from any program is a draft for them, not a replacement.
+
+## How to start
+
+- Download Kazmo for Windows and open it.
+- Press + in the message box and add the file.
+- Ask one of the questions above, in your own words.
+
+## Common questions
+
+### Will the layout stay the same?
+
+Not exactly. You get a clean new document. A page with many boxes and columns needs work by hand.
+
+### Can it translate a scanned page?
+
+Yes, in Arabic and English. Read the scan's text first, because a mistake there becomes a mistake in the translation.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/photo-of-a-page-to-text.html
+
+# Turn a photo of a page into text you can edit
+
+Add the photo to Kazmo and ask for the words exactly as written, then ask for a Word file. The photo decides the result: stand straight above the page, use daylight, and fill the frame. For one line from a screenshot, the text tool in Windows 11 Snipping Tool is faster.
+
+- What you have: What works
+- One line in a screenshot: Snipping Tool in Windows 11: text actions, then copy
+- A printed page: Kazmo: "Write out this page exactly and don't correct it"
+- A table on paper: Kazmo: "Put this table in an Excel file"
+- A whiteboard: Kazmo: "Write what is on the board, then sort it into tasks"
+
+## Take a photo that reads well
+
+- Hold the phone parallel to the page, not at an angle.
+- Move until your shadow is off the paper.
+- One page in each photo.
+- Tap on the text to focus before you take it.
+
+## Copy first, fix later
+
+Ask for the exact words first. If you ask for a corrected text at once, you can't tell what was on the page and what was changed.
+
+## How to start
+
+- Download Kazmo for Windows and open it.
+- Press + in the message box and add the file.
+- Ask one of the questions above, in your own words.
+
+## Common questions
+
+### Does it read handwriting?
+
+Clear handwriting, partly. Treat the result as a draft and read it beside the photo.
+
+### Which languages?
+
+Reading text from pictures works for Arabic and English.
+
+---
+
+Source: https://kazmo.alsakkaf.site/en/recording-to-notes.html
+
+# Turn a recording into notes
+
+Add the audio file to Kazmo and ask for notes instead of a full transcript: what was decided, who does what, and what is still open. It takes common types such as MP3, M4A and WAV and reads up to the first 90 minutes of one file, so split anything longer.
+
+- Recording: Ask for
+- A meeting: Decisions, tasks with names, and open questions, in three lists.
+- A lecture: The main ideas in order, and the examples the teacher used.
+- An interview: The answers grouped by topic, with exact words for the strong ones.
+- A voice note to yourself: A list of tasks, without the thinking aloud.
+
+## Get better sound
+
+- Put the phone in the middle of the table, on something soft.
+- Ask people to say their names at the start.
+- Close the window. Steady noise hurts more than distance.
+
+## Ask before you record
+
+In many places you need permission to record other people. Say it aloud at the start, and the permission is in the recording too.
+
+## How to start
+
+- Download Kazmo for Windows and open it.
+- Press + in the message box and add the file.
+- Ask one of the questions above, in your own words.
+
+## Common questions
+
+### Does it know who is speaking?
+
+Don't count on it. Ask people to say their names, or add the names yourself afterwards.
+
+### Can I talk to it instead of recording?
+
+Yes. Kazmo has voice calls in Arabic and English, and the chat stays afterwards.

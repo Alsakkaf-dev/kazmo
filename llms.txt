@@ -1,0 +1,41 @@
+# Kazmo (كازمو)
+
+> Kazmo AI for Windows is a free smart assistant that summarizes PDF, Word and Excel files, builds whole projects in your folder, and talks with you by voice.
+
+Made by Alsakkaf. Runs on Windows 10 and 11, 64-bit. Free to download and use; daily limits depend on the plan. An account and an internet connection are needed.
+
+## Main pages
+
+- [Kazmo in English](https://kazmo.alsakkaf.site/en/): what it does
+- [كازمو بالعربي](https://kazmo.alsakkaf.site/): الصفحة الرئيسية
+- [Download](https://github.com/Alsakkaf-dev/kazmo/releases/latest/download/KazmoSetup.exe): the installer
+- [Privacy](https://kazmo.alsakkaf.site/privacy.html): what stays on the PC and what is sent
+- [Everything in one file](https://kazmo.alsakkaf.site/llms-full.txt)
+
+## Features
+
+- Reads and summarizes PDF, Word, Excel and pictures
+- Builds whole projects inside the folder you choose
+- Voice calls in Arabic and English
+- Makes and edits pictures from your words
+- Writes Excel, Word and PDF files
+- Searches the web and shows its sources
+- Reminds you on your PC
+
+## Guides and tools
+
+- [Free tool: is my PDF scanned?](https://kazmo.alsakkaf.site/en/scanned-pdf-checker.html): Check in seconds which pages of a PDF are scanned pictures and which have real text, with the word count. Free, no sign-up, the file stays on your device.
+- [What is Kazmo?](https://kazmo.alsakkaf.site/en/what-is-kazmo.html): Kazmo (كازمو) is a free AI assistant for Windows 10 and 11 that reads your files, builds projects in a folder and talks with you. What it does and how to install it.
+- [Summarize a PDF on Windows](https://kazmo.alsakkaf.site/en/summarize-pdf-on-windows.html): Summarize a PDF on Windows with a free AI desktop app: add the file, ask for the main points, then ask about any page. Works with long and scanned PDFs.
+- [Read a scanned PDF](https://kazmo.alsakkaf.site/en/read-scanned-pdf.html): Can't select or search the text in a PDF? It is a scan. How to read, search and summarize scanned PDF pages on Windows with OCR and a free AI assistant.
+- [Ask about Excel and Word files](https://kazmo.alsakkaf.site/en/ask-questions-about-excel-and-word-files.html): Ask an Excel sheet or a Word document a question in plain words, get a chart or a new file back. A free AI desktop assistant for Windows 10 and 11.
+- [Build a project in a folder](https://kazmo.alsakkaf.site/en/build-a-project-in-a-folder.html): Describe a website or a small program and a free AI assistant for Windows builds it in a folder you choose: it plans, writes the files, tests and fixes them.
+- [Talk to your PC in Arabic or English](https://kazmo.alsakkaf.site/en/voice-assistant-arabic-english.html): Talk to your PC in Arabic or English: Kazmo is a free AI voice assistant for Windows 10 and 11. Interrupt it, change the subject, and keep the chat after.
+- [Summarize a contract](https://kazmo.alsakkaf.site/en/summarize-a-contract.html): What to ask an AI assistant about a lease, job offer or service contract, which clauses to read yourself, and how to do it on Windows for free.
+- [Turn lecture slides into study notes](https://kazmo.alsakkaf.site/en/turn-lecture-slides-into-study-notes.html): Turn lecture PDFs into notes, flashcards and practice questions with a free AI assistant for Windows, and learn from them instead of only reading.
+- [Understand a research paper](https://kazmo.alsakkaf.site/en/understand-a-research-paper.html): Six questions that take a research paper apart: what was tested, on whom, what was found and how strong it is. With a free AI assistant on Windows.
+- [Turn invoices into an Excel sheet](https://kazmo.alsakkaf.site/en/invoices-to-excel.html): Get the date, seller, tax and total out of PDF invoices and receipt photos into one Excel sheet on Windows, and check the result in a minute.
+- [Compare two documents](https://kazmo.alsakkaf.site/en/compare-two-documents.html): Find what really changed between two versions of a PDF or Word file: exact edits, changed meaning, and what to check by hand. Free on Windows.
+- [Translate a document, Arabic and English](https://kazmo.alsakkaf.site/en/translate-a-document-arabic-english.html): Translate a PDF or Word file between Arabic and English on Windows, keep names and numbers right, and get a Word file back. Tips for a natural result.
+- [Turn a photo of a page into text](https://kazmo.alsakkaf.site/en/photo-of-a-page-to-text.html): Get the text out of a photo, a screenshot or a whiteboard on Windows and into a Word file. How to take the photo, what to ask, and what to check.
+- [Turn a recording into notes](https://kazmo.alsakkaf.site/en/recording-to-notes.html): Turn a recorded meeting, lecture or voice note into text and short notes on Windows: file types, length, better sound, and the questions to ask.
